@@ -1,0 +1,20 @@
+{
+  "name": "mac-guard-worker",
+  "version": "2.6.0",
+  "description": "MAC GUARD ALPHA V2 — Worker externo 24/7 para paper trading multi-ativo (OKX primária, Gate fallback). Paper trading only — nenhuma ordem real.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:shadow": "WORKER_MODE=shadow node src/index.js",
+    "start:write": "WORKER_MODE=write node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test src/engine/__tests__/"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@base44/sdk": "^0.8.64"
+  }
+}
